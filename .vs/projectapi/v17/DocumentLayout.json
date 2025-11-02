@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0627\u0646\u0627\\c#2\\projectapi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB48B65-0C18-4F12-99D1-248F821AFA66}|projectapi\\projectapi.csproj|d:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB48B65-0C18-4F12-99D1-248F821AFA66}|projectapi\\projectapi.csproj|solutionrelative:projectapi\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB48B65-0C18-4F12-99D1-248F821AFA66}|projectapi\\projectapi.csproj|d:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB48B65-0C18-4F12-99D1-248F821AFA66}|projectapi\\projectapi.csproj|solutionrelative:projectapi\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB48B65-0C18-4F12-99D1-248F821AFA66}|projectapi\\projectapi.csproj|d:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\controllers\\roomscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB48B65-0C18-4F12-99D1-248F821AFA66}|projectapi\\projectapi.csproj|solutionrelative:projectapi\\controllers\\roomscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB48B65-0C18-4F12-99D1-248F821AFA66}|projectapi\\projectapi.csproj|d:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB48B65-0C18-4F12-99D1-248F821AFA66}|projectapi\\projectapi.csproj|solutionrelative:projectapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 153,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "D:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "projectapi\\Controllers\\BookingsController.cs",
+              "ToolTip": "D:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "projectapi\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T11:33:08.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "D:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "projectapi\\Services\\BookingService.cs",
+              "ToolTip": "D:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\Services\\BookingService.cs",
+              "RelativeToolTip": "projectapi\\Services\\BookingService.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAqwE4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T11:30:53.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoomsController.cs",
+              "DocumentMoniker": "D:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\Controllers\\RoomsController.cs",
+              "RelativeDocumentMoniker": "projectapi\\Controllers\\RoomsController.cs",
+              "ToolTip": "D:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\Controllers\\RoomsController.cs",
+              "RelativeToolTip": "projectapi\\Controllers\\RoomsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T11:18:11.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "projectapi\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\\u0627\u0646\u0627\\c#2\\projectapi\\projectapi\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "projectapi\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T11:17:23.043Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
