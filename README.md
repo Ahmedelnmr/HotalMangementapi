@@ -4,11 +4,11 @@ A REST API for hotel room booking. Guests register, browse available rooms, book
 
 ## Features
 
-- **Auth**: register and login with JWT bearer tokens (ASP.NET Core Identity), Admin role.
-- **Rooms**: list room types, list available rooms, get a room by id (public endpoints).
-- **Bookings** (login required): create a booking with check-in and check-out dates (rejected if the room is unavailable or dates are invalid), list your own bookings.
-- **Admin only**: list all bookings, set a booking status to `Confirmed` or `Cancelled`.
-- **Payments**: one payment per booking (amount, date, method).
+- Auth: register and login with JWT bearer tokens (ASP.NET Core Identity), Admin role.
+- Rooms: list room types, list available rooms, get a room by id (public endpoints).
+- Bookings (login required): create a booking with check-in and check-out dates (rejected if the room is unavailable or dates are invalid), list your own bookings.
+- Admin only: list all bookings, set a booking status to `Confirmed` or `Cancelled`.
+- Payments: one payment per booking (amount, date, method).
 - Swagger UI with JWT authorization.
 
 ## Endpoints
@@ -48,7 +48,3 @@ dotnet run --project projectapi
 ```
 
 Then open `/swagger`.
-
-## Author
-
-Ahmed Elnmr, https://github.com/Ahmedelnmr
